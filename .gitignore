@@ -1,0 +1,33 @@
+New-Item -Path ".gitignore" -Type File -Value '# Dependencies
+node_modules
+/.pnp
+.pnp.js
+
+# Testing
+coverage
+.nyc_output
+
+# Next.js
+/.next/
+/out/
+*.log
+
+# Environment variables
+.env.local
+.env.*.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build
+dist
+build
+
+# OS
+Thumbs.db
+.DS_Store'
